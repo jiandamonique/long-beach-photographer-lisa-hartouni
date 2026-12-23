@@ -285,3 +285,11 @@ footer.footer-stacked .footer-bottom{display:flex;justify-content:space-between;
 .nav-dropdown a{display:block;font-size:14px;padding:9px 16px;color:var(--muted);text-decoration:none;white-space:nowrap;border-radius:0}
 .nav-dropdown a:hover{color:var(--ink);background:var(--mist)}
 .nav-group:hover .nav-dropdown,.nav-group:focus-within .nav-dropdown{display:block}
+
+/* Photo galleries (series sections) */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:20px}
+.g-item{margin:0}.g-item a{display:block;border-radius:4px;overflow:hidden;background:var(--panel)}
+.g-item img{width:100%;height:210px;object-fit:cover;display:block}
+.g-item.doc img{object-fit:contain;background:#eceae3}
+.g-item figcaption{font-size:13px;line-height:1.35;margin-top:6px}.g-item figcaption span{display:block;color:var(--steel);font-size:12px}
+.series-links{font-size:14px;line-height:1.9;margin:12px 0}.series-links a{white-space:nowrap}
